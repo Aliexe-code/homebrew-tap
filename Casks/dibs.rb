@@ -4,21 +4,21 @@ cask "dibs" do
 
   on_macos do
     on_arm do
-      sha256 "15323ffbf936debf7f2ded8c492d74f635e723ee2297e179722454785e85c74d"
+      sha256 "ce90b3e03d013caf71be5bac4b1fe59226906a96eb297aedff9da5fb189ca08a"
       url "https://github.com/Aliexe-code/dibs/releases/download/v#{version}/dibs_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c913948479610301f0d6c92874106a6546660eb2277490575a5e86af4cb4be11"
+      sha256 "69b66a38b53f60fab231f5bcdd9c1b62f0a53372a770302ce2b584ec3eee6661"
       url "https://github.com/Aliexe-code/dibs/releases/download/v#{version}/dibs_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "88c17668695836b766f5d4185940ed195f95f512922d615c6d8b7719d6f3c19c"
+      sha256 "c30347af202416cc7fdd4e84684e6fa59dfda247ba77fecb72c52465c062df4a"
       url "https://github.com/Aliexe-code/dibs/releases/download/v#{version}/dibs_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0c10cca6eeaf629468aa85ee782418d2dd4679d88312fb3a7f4a51796035a104"
+      sha256 "f169c10ce5d4e26a03768a7d65a6f4653e68528936df381c768509c82635b9e5"
       url "https://github.com/Aliexe-code/dibs/releases/download/v#{version}/dibs_#{version}_linux_amd64.tar.gz"
     end
   end
